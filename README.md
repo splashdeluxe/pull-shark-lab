@@ -10,7 +10,15 @@ so the history reads like a work log.
 ## What's here
 
 - `NOTES.md` — running notes and current goals
-- `tools/` — small, working helpers (shell and Python)
+- `tools/` — small, working helpers (Python, standard library only):
+  merged-PR and star counters, a repo health check, an achievement
+  progress calculator, plus streak, CSV, Markdown, JSON, ICS and text
+  utilities
+- `tests/` — unit tests for the tools' pure functions
+- `notes/` — what I have learned about the badges I am working on
+  (Pull Shark tiers, Galaxy Brain rules, organic Starstruck)
+- `templates/` — the pull-request, discussion-answer and changelog
+  shapes I reuse
 
 ## Working style
 
