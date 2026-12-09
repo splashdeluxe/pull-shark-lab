@@ -1,5 +1,18 @@
 # Notes
 
+## 2026-12-09 — First full batch day
+
+- Pull Shark status: 42 merged PRs counted, 86 to go to Silver (128).
+  Yesterday's 10 prepared branches all merged, across five repos.
+- Working target raised: 40 real pull requests per day across all repos.
+  The honest-number rule stands: fewer genuine changes means fewer PRs,
+  stated plainly, never padded.
+- Galaxy Brain still 1/2: one accepted answer (mattpocock/skills #1409),
+  one posted answer still unmarked (ggml-org/llama.cpp #31132).
+- Starstruck still 3/16 on ai-job-search-template.
+- Today this lab gets its working kit: eight small tools with tests,
+  notes on the three active badges, templates, LICENSE, CONTRIBUTING.
+
 ## 2026-12-08 — Repo created
 
 This repo is the dedicated working repo for the Pull Shark goal.
