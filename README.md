@@ -13,7 +13,13 @@ so the history reads like a work log.
 - `tools/` — small, working helpers (Python, standard library only):
   merged-PR and star counters, a repo health check, an achievement
   progress calculator, plus streak, CSV, Markdown, JSON, ICS and text
-  utilities
+  utilities. Added 2026-12-10: slug and case converters, a semver
+  comparator, date and duration arithmetic, base64 and hash tools, URL,
+  UUID, email and IBAN validators, a cron next-run finder, JSON
+  flattening, CSV column stats, Markdown link extraction, word
+  frequency, colour conversion, Roman numerals, Luhn and password
+  shape checks, epoch conversion and a text differ — each with its
+  own unit tests under `tests/`
 - `tests/` — unit tests for the tools' pure functions
 - `notes/` — what I have learned about the badges I am working on
   (Pull Shark tiers, Galaxy Brain rules, organic Starstruck)
